@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+ul {
+    display: flex;
+    gap: 50px;
+    background: #565353;
+    padding: 10px;
+    font-size: 20px;
+}
+
+.a1 {
+    color: white;
+    text-transform: capitalize;
+}
+
+.a1:hover{
+border-bottom: 1px solid white;
+}
+.h1{
+    color:white;
+}
+footer{
+    background: #0000005e;
+    padding: 10px;
+    height: 200px;
+    text-align: center;
+}
+.form{
+    border: 1px solid;
+    width: 40vh;
+    padding: 30px;
+    border-radius: 10px;
+}
+.container{
+    display: grid;
+    place-items: center;
+    height: 100ch;
+}
+textarea{
+    height: 50px;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    width: 100%;
+    border-radius: 4px;
+}
+input,select{
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    width: 100%;
+    border-radius: 4px;
+}
+input[type="submit"]{
+    margin-top: 40px;
+    border-radius: 7px;
+    background-color: rgb(28, 46, 245);
+    color: white;
+    font-size: 20px;
+}
+label{
+    font-size: 20px;
+    text-transform: capitalize;
+}
+.create,.update{
+    text-align: center;
+    margin-bottom: 20px;
+    border: 1px solid;
+    border-radius: 5px;
+    background-color: rgb(28, 46, 245);
+    color: white;
+    text-transform: uppercase;
+}
+.article_container{
+    border: 1px solid #ddd;
+    width: 40vh;
+    padding: 10px 12px;
+    border-radius: 5px;
+    margin: 20px;
+    word-wrap: break-word;
+}
+.stat{
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: underline;
+}
+button[type="button"]{
+    padding: 5px;
+    text-transform: capitalize;
+    margin-top: 20px;
+}
+.btnsupp{
+    background-color: red;
+    color: white;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+.btnmod{
+    background-color: rgb(12, 242, 12);
+    color: white;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+.comt{
+    width: 100px;
+}
+.input_comt{
+    width:50vh;
+    margin-left: 30px;
+}
+.form_comt{
+    display: flex;
+}
